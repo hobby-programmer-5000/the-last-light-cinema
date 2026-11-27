@@ -1,0 +1,45 @@
+{
+  "id": "S14",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 6,
+  "target_frames": 144,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChdxeGtKYS1QeUtNRDcxZThQM1pLZTRRVRIXcXhrSmEtUHlLTUQ3MWU4UDNaS2U0UVU",
+  "gen_elapsed_s": 90.67,
+  "total_elapsed_s": 93.6,
+  "usage": {
+    "initial_input_tokens": 35098,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 34752
+      },
+      {
+        "modality": "text",
+        "tokens": 346
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 52128
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 35098,
+    "total_output_tokens": 52128,
+    "total_thought_tokens": 442,
+    "total_tokens": 87668,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain.  Upgrade this medium-wide dusk relay shot on the deep indigo-violet hexagonal plaza into real 65mm live-action footage. CRITICAL: keep ONLY the exact FOUR existing figures from the input video in their exact left-to-right positions and poses (NEVER add extra figures and NEVER swap weapons!): far left small hooded archer standing, center-left hooded swordswoman raising her crystal sword upward, center tall veiled saffron figure tilting the large circular glass ring lens, right kneeling bronze box-helmed knight planting his convex bronze mirror shield in the stone. Preserve the golden shaft of last sunlight bouncing from the planted shield into the tilted ring lens, scorching a smoking line across the flagstones, climbing along the swordswoman's raised blade, and blooming into radiant pure white-gold (#FFF3D6) ONLY at the exact climax moment from the input video. ZERO visible faces or hair. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 6.0373,
+    "size_bytes": 3860641,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 144
+  }
+}

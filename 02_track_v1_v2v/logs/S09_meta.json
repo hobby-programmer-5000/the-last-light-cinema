@@ -1,0 +1,49 @@
+{
+  "id": "S09",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 6,
+  "target_frames": 144,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChZNdzhKYS1lREs1bi0xZThQOTRTYk1BEhZNdzhKYS1lREs1bi0xZThQOTRTYk1B",
+  "gen_elapsed_s": 95.67,
+  "total_elapsed_s": 100.44,
+  "usage": {
+    "initial_input_tokens": 37299,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 2200
+      },
+      {
+        "modality": "text",
+        "tokens": 347
+      },
+      {
+        "modality": "video",
+        "tokens": 34752
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 52128
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 37299,
+    "total_output_tokens": 52128,
+    "total_thought_tokens": 1082,
+    "total_tokens": 90509,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain. Use the first reference image strictly for dark basalt 24-rib onion fortress masonry and salt-plain dusk textures, and the second reference image strictly for slate-scale bell cloak, six iron collar ribs, hexagonal violet flame-cage head, and twisted staff textures only\u2014never copy any reference image's framing, character count, or subject size. Upgrade this over-the-shoulder plaza shot into real 65mm live-action footage: keep ONLY the exact four existing foreground figures standing in their exact positions and original costume colours throughout the entire shot (NEVER add a fifth figure and NEVER erase or replace any foreground hero!). Preserve the violet gate flame sucking inward, the rolling violet fire surging across the distant stone bridge, condensing into the dark 7.2m slate-scaled giant Seluan far away at the bridge entrance right where he appears in the input video, and the hexagonal gate reigniting violet behind him. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 6.0373,
+    "size_bytes": 6446881,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 144
+  }
+}

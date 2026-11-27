@@ -1,0 +1,35 @@
+{
+  "mode": "final",
+  "elapsedSec": 376.26,
+  "effectiveFps": 5.61,
+  "totalFrames": 2112,
+  "fps": 24,
+  "durationSec": 88,
+  "outputMp4": "04_track_v3_webgl\\V3_code_webgl_graphic_cinema.mp4",
+  "videoOnlyMp4": "04_track_v3_webgl\\V3_video_only_1080p.mp4",
+  "audioMuxed": true,
+  "contactSheet": "04_track_v3_webgl\\final_contact_sheet_4x4.png",
+  "criticalStrip": "04_track_v3_webgl\\final_critical_1x3.png",
+  "runtime": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  "seekDeterminism": [
+    {
+      "frame": 2054,
+      "mae": 0,
+      "pass": true
+    },
+    {
+      "frame": 1512,
+      "mae": 0.001943,
+      "pass": true
+    },
+    {
+      "frame": 446,
+      "mae": 0.000171,
+      "pass": true
+    }
+  ]
+}

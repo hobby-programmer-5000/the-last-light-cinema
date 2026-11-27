@@ -1,0 +1,445 @@
+[
+  {
+    "target": "S02_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S02_last_live.png",
+    "elapsed_s": 35.74,
+    "interaction_id": "v1_Chc0d29KYTdfUkktS012cjBQbHF5UW1RYxIXNHdvSmE3X1JJLUtNdnIwUGxxeVFtUWM"
+  },
+  {
+    "target": "S02_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S02_first_live.png",
+    "elapsed_s": 37.85,
+    "interaction_id": "v1_Chc0Z29KYThHWUpaN3AxZThQNXVhaTBRdxIXNGdvSmE4R1lKWjdwMWU4UDV1YWkwUXc"
+  },
+  {
+    "target": "S11_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_first_live.png",
+    "elapsed_s": 57.07,
+    "interaction_id": "v1_Chc1d29KYTdQTUNMQ1B2cjBQMzdMRjRBNBIXNXdvSmE3UE1DTENQdnIwUDM3TEY0QTQ"
+  },
+  {
+    "target": "S11_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_last_live.png",
+    "elapsed_s": 58.75,
+    "interaction_id": "v1_Chc2QW9KYS0tekNLdTkxZThQN3JESTRBURIXNkFvSmEtLXpDS3U5MWU4UDdyREk0QVE"
+  },
+  {
+    "target": "S11_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_first_live.png",
+    "elapsed_s": 48.37,
+    "interaction_id": "v1_Chctd3NKYTVYbUlaaXcycm9QeV9yLW9BNBIXLXdzSmE1WG1JWml3MnJvUHlfci1vQTQ"
+  },
+  {
+    "target": "S11_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_last_live.png",
+    "elapsed_s": 49.14,
+    "interaction_id": "v1_ChdLQXdKYTRha0F2dmI5dE1QX09uQWtRZxIXS0F3SmE0YWtBdnZiOXRNUF9PbkFrUWc"
+  },
+  {
+    "target": "S02_first",
+    "status": "SKIPPED",
+    "path": "03_track_v2_i2v\\keyframes_live\\S02_first_live.png"
+  },
+  {
+    "target": "S04_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S04_first_live.png",
+    "elapsed_s": 34.09,
+    "interaction_id": "v1_ChdvQXdKYTR1dEN1NzkxZThQMnJIOC1BZxIXb0F3SmE0dXRDdTc5MWU4UDJySDgtQWc"
+  },
+  {
+    "target": "S01_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S01_first_live.png",
+    "elapsed_s": 39.44,
+    "interaction_id": "v1_Chdtd3dKYTh5ME1iT2QwLWtQNHB6djhBRRIXbXd3SmE4eTBNYk9kMC1rUDRwenY4QUU"
+  },
+  {
+    "target": "S05_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S05_first_live.png",
+    "elapsed_s": 41.52,
+    "interaction_id": "v1_ChZvQXdKYTZNTmhwZlY3d19YekpPNER3EhZvQXdKYTZNTmhwZlY3d19YekpPNER3"
+  },
+  {
+    "target": "S03_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S03_first_live.png",
+    "elapsed_s": 43.18,
+    "interaction_id": "v1_Chdvd3dKYThxeUU3VGN2cjBQak1lUWtROBIXb3d3SmE4cXlFN1RjdnIwUGpNZVFrUTg"
+  },
+  {
+    "target": "S06_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S06_first_live.png",
+    "elapsed_s": 45.32,
+    "interaction_id": "v1_ChdvUXdKYTRhcE9aN3AxZThQNXVhaTBRdxIXb1F3SmE0YXBPWjdwMWU4UDV1YWkwUXc"
+  },
+  {
+    "target": "S11_first",
+    "status": "SKIPPED",
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_first_live.png"
+  },
+  {
+    "target": "S09_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S09_first_live.png",
+    "elapsed_s": 31.77,
+    "interaction_id": "v1_Chd5QXdKYTRQX0xQRE4wLWtQZ04zczRRYxIXeUF3SmE0UF9MUEROMC1rUGdOM3M0UWM"
+  },
+  {
+    "target": "S10_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S10_first_live.png",
+    "elapsed_s": 31.84,
+    "interaction_id": "v1_Chd5d3dKYTZlTkpPblo5dE1QZ19YNWdBbxIXeXd3SmE2ZU5KT25aOXRNUGdfWDVnQW8"
+  },
+  {
+    "target": "S08_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S08_first_live.png",
+    "elapsed_s": 36.73,
+    "interaction_id": "v1_Chd4QXdKYTVENkVaRGgwLWtQNl9tNW1BMBIXeEF3SmE1RDZFWkRoMC1rUDZfbTVtQTA"
+  },
+  {
+    "target": "S12_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S12_first_live.png",
+    "elapsed_s": 35.93,
+    "interaction_id": "v1_Chd5Z3dKYTViQkg5V04xZThQNXAyWTRRbxIXeWd3SmE1YkJIOVdOMWU4UDVwMlk0UW8"
+  },
+  {
+    "target": "S07_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S07_first_live.png",
+    "elapsed_s": 52.88,
+    "interaction_id": "v1_Chd2Z3dKYTR6RkUtUFIycm9QeF9HS2lBSRIXdmd3SmE0ekZFLVBSMnJvUHhfR0tpQUk"
+  },
+  {
+    "target": "S14_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S14_first_live.png",
+    "elapsed_s": 33.95,
+    "interaction_id": "v1_ChY1d3dKYTdoOWs3VGF1Zy1NamFLQkNBEhY1d3dKYTdoOWs3VGF1Zy1NamFLQkNB"
+  },
+  {
+    "target": "S16_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S16_first_live.png",
+    "elapsed_s": 33.47,
+    "interaction_id": "v1_Chc3UXdKYTl2U0lhbTQwLWtQM0pUWjRBdxIXN1F3SmE5dlNJYW00MC1rUDNKVFo0QXc"
+  },
+  {
+    "target": "S13_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S13_first_live.png",
+    "elapsed_s": 41.81,
+    "interaction_id": "v1_Chc1d3dKYTVtMUt0V04xZThQNXAyWTRRbxIXNXd3SmE1bTFLdFdOMWU4UDVwMlk0UW8"
+  },
+  {
+    "target": "S15_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S15_first_live.png",
+    "elapsed_s": 41.34,
+    "interaction_id": "v1_Chc2Z3dKYTdhb0hlal8ycm9QeTVyNTRBRRIXNmd3SmE3YW9IZWpfMnJvUHk1cjU0QUU"
+  },
+  {
+    "target": "S02_last",
+    "status": "SKIPPED",
+    "path": "03_track_v2_i2v\\keyframes_live\\S02_last_live.png"
+  },
+  {
+    "target": "S01_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S01_last_live.png",
+    "elapsed_s": 46.61,
+    "interaction_id": "v1_ChdIUTBKYTh6ek43cTMwLWtQc0lPdDJRNBIXSFEwSmE4enpON3EzMC1rUHNJT3QyUTQ"
+  },
+  {
+    "target": "S05_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S05_last_live.png",
+    "elapsed_s": 55.32,
+    "interaction_id": "v1_ChdKQTBKYTlldkF1blo5dE1QLXZUNWdBbxIXSkEwSmE5ZXZBdW5aOXRNUC12VDVnQW8"
+  },
+  {
+    "target": "S04_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S04_last_live.png",
+    "elapsed_s": 52.56,
+    "interaction_id": "v1_ChdKQTBKYTZQT0w1RzMxZThQNFBpYmdRcxIXSkEwSmE2UE9MNUczMWU4UDRQaWJnUXM"
+  },
+  {
+    "target": "S06_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S06_last_live.png",
+    "elapsed_s": 57.45,
+    "interaction_id": "v1_ChdLQTBKYTVlYklNcTgxZThQcU1lYXlRWRIXS0EwSmE1ZWJJTXE4MWU4UHFNZWF5UVk"
+  },
+  {
+    "target": "S03_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S03_last_live.png",
+    "elapsed_s": 63.97,
+    "interaction_id": "v1_ChdLUTBKYTRmcUJZYVgxZThQMTh5VHVBOBIXS1EwSmE0ZnFCWWFYMWU4UDE4eVR1QTg"
+  },
+  {
+    "target": "S11_last",
+    "status": "SKIPPED",
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_last_live.png"
+  },
+  {
+    "target": "S10_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S10_last_live.png",
+    "elapsed_s": 44.0,
+    "interaction_id": "v1_ChdYdzBKYTlMdUFyaTMwLWtQczRIRC1RVRIXWHcwSmE5THVBcmkzMC1rUHM0SEQtUVU"
+  },
+  {
+    "target": "S07_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S07_last_live.png",
+    "elapsed_s": 58.16,
+    "interaction_id": "v1_ChdWUTBKYTdlaUpiU3oycm9QMTVlQ21BRRIXVlEwSmE3ZWlKYlN6MnJvUDE1ZUNtQUU"
+  },
+  {
+    "target": "S08_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S08_last_live.png",
+    "elapsed_s": 53.75,
+    "interaction_id": "v1_ChdZUTBKYTZfNkdjaXIwLWtQbjRmTGdRMBIXWVEwSmE2XzZHY2lyMC1rUG40ZkxnUTA"
+  },
+  {
+    "target": "S12_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S12_last_live.png",
+    "elapsed_s": 46.31,
+    "interaction_id": "v1_ChdhUTBKYThmNUNaTzAycm9QakkyaWdRZxIXYVEwSmE4ZjVDWk8wMnJvUGpJMmlnUWc"
+  },
+  {
+    "target": "S09_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S09_last_live.png",
+    "elapsed_s": 56.66,
+    "interaction_id": "v1_ChdhUTBKYTZxb0c3Mi0xZThQcEwtSy1RMBIXYVEwSmE2cW9HNzItMWU4UHBMLUstUTA"
+  },
+  {
+    "target": "S13_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S13_last_live.png",
+    "elapsed_s": 38.47,
+    "interaction_id": "v1_ChdodzBKYThfNEFxM1o5dE1QOVp2djhBbxIXaHcwSmE4XzRBcTNaOXRNUDladnY4QW8"
+  },
+  {
+    "target": "S16_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S16_last_live.png",
+    "elapsed_s": 30.03,
+    "interaction_id": "v1_ChdrQTBKYThta0k2T04xZThQcjhUUDRRVRIXa0EwSmE4bWtJNk9OMWU4UHI4VFA0UVU"
+  },
+  {
+    "target": "S14_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S14_last_live.png",
+    "elapsed_s": 46.77,
+    "interaction_id": "v1_ChZoUTBKYV9yMUVfNngycm9QeXVIZllBEhZoUTBKYV9yMUVfNngycm9QeXVIZllB"
+  },
+  {
+    "target": "S15_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S15_last_live.png",
+    "elapsed_s": 49.05,
+    "interaction_id": "v1_ChdqQTBKYTgyUk04TDgxZThQNEplMjRRSRIXakEwSmE4MlJNOEw4MWU4UDRKZTI0UUk"
+  },
+  {
+    "target": "S11_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S11_last_live.png",
+    "elapsed_s": 42.78,
+    "interaction_id": "v1_ChdJUTRKYTVhT0pQV3oxZThQd29PbGtBVRIXSVE0SmE1YU9KUFd6MWU4UHdvT2xrQVU"
+  },
+  {
+    "target": "S08_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S08_last_live.png",
+    "elapsed_s": 52.27,
+    "interaction_id": "v1_ChZGdzRKYTd5MUxzNjUycm9QNHNqZFdREhZGdzRKYTd5MUxzNjUycm9QNHNqZFdR"
+  },
+  {
+    "target": "S06_first",
+    "status": "FAILED",
+    "error": "Error code: 429 - {'error': {'message': 'Your project has exceeded its monthly spending cap. Please go to AI Studio at https://ai.studio/spend to manage your project spend cap. Learn more at https://ai.google.dev/gemini-api/docs/billing#project-spend-caps. ', 'code': 'too_many_requests'}}"
+  },
+  {
+    "target": "S06_last",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S06_last_live.png",
+    "elapsed_s": 186.4,
+    "interaction_id": "v1_Chd3ejBKYS1ERUlfdmN2cjBQLTZIdTJBOBIXd3owSmEtREVJX3ZjdnIwUC02SHUyQTg"
+  },
+  {
+    "target": "S06_first",
+    "status": "SUCCESS",
+    "raw_size": [
+      3168,
+      1344
+    ],
+    "path": "03_track_v2_i2v\\keyframes_live\\S06_first_live.png",
+    "elapsed_s": 36.83,
+    "interaction_id": "v1_ChdJajRKYTkzTEE4UDExZThQb0p2UWtBcxIXSWo0SmE5M0xBOFAxMWU4UG9KdlFrQXM"
+  }
+]

@@ -1,0 +1,233 @@
+{
+  "mode": "preview",
+  "elapsedSec": 14,
+  "msPerFrame": 736.8,
+  "contactSheet": "04_track_v3_webgl\\preview_contact_sheet_4x4.png",
+  "criticalStrip": "04_track_v3_webgl\\preview_critical_1x3.png",
+  "runtime": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  "seekDeterminism": [
+    {
+      "frame": 2054,
+      "mae": 0,
+      "pass": true
+    },
+    {
+      "frame": 1512,
+      "mae": 0,
+      "pass": true
+    },
+    {
+      "frame": 446,
+      "mae": 0.000109,
+      "pass": true
+    },
+    {
+      "frame": 1817,
+      "mae": 0.000055,
+      "pass": true
+    },
+    {
+      "frame": 138,
+      "mae": 0.000001,
+      "pass": true
+    }
+  ],
+  "telemetry": [
+    {
+      "f": 138,
+      "t": 5.7083,
+      "shot": "S01",
+      "act": "ACT I",
+      "m": 23.9349,
+      "elevDeg": 7.2187,
+      "discVis": 1,
+      "charge": 0,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 13.58
+    },
+    {
+      "f": 208,
+      "t": 8.625,
+      "shot": "S02",
+      "act": "ACT I",
+      "m": 21.9563,
+      "elevDeg": 6.7241,
+      "discVis": 1,
+      "charge": 0.0009,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 14.589
+    },
+    {
+      "f": 356,
+      "t": 14.7917,
+      "shot": "S03",
+      "act": "ACT II",
+      "m": 18.9535,
+      "elevDeg": 5.9734,
+      "discVis": 1,
+      "charge": 0.1023,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 16.438
+    },
+    {
+      "f": 446,
+      "t": 18.5417,
+      "shot": "S04",
+      "act": "ACT II",
+      "m": 16.9576,
+      "elevDeg": 5.4744,
+      "discVis": 1,
+      "charge": 0.201,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 17.947
+    },
+    {
+      "f": 642,
+      "t": 26.7083,
+      "shot": "S05",
+      "act": "ACT II",
+      "m": 14.9049,
+      "elevDeg": 4.9612,
+      "discVis": 1,
+      "charge": 0.3565,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 19.814
+    },
+    {
+      "f": 784,
+      "t": 32.625,
+      "shot": "S06",
+      "act": "ACT III",
+      "m": 10.9563,
+      "elevDeg": 3.9741,
+      "discVis": 1,
+      "charge": 0.44,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 24.758
+    },
+    {
+      "f": 912,
+      "t": 37.9583,
+      "shot": "S07",
+      "act": "ACT III",
+      "m": 8.4507,
+      "elevDeg": 3.3477,
+      "discVis": 1,
+      "charge": 0.4494,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 29.404
+    },
+    {
+      "f": 1036,
+      "t": 43.125,
+      "shot": "S08",
+      "act": "ACT III",
+      "m": 6.1479,
+      "elevDeg": 2.772,
+      "discVis": 1,
+      "charge": 0.5565,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 35.524
+    },
+    {
+      "f": 1184,
+      "t": 49.2917,
+      "shot": "S09",
+      "act": "ACT IV",
+      "m": 4.1118,
+      "elevDeg": 2.263,
+      "discVis": 1,
+      "charge": 0.6444,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 43.526
+    },
+    {
+      "f": 1272,
+      "t": 52.9583,
+      "shot": "S10",
+      "act": "ACT IV",
+      "m": 2.9507,
+      "elevDeg": 1.9727,
+      "discVis": 1,
+      "charge": 0.6767,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 49.937
+    },
+    {
+      "f": 1512,
+      "t": 62.9583,
+      "shot": "S11",
+      "act": "ACT IV",
+      "m": 2.3574,
+      "elevDeg": 1.8244,
+      "discVis": 1,
+      "charge": 0.71,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 54
+    },
+    {
+      "f": 1546,
+      "t": 64.375,
+      "shot": "S12",
+      "act": "ACT IV",
+      "m": 2.3338,
+      "elevDeg": 1.8184,
+      "discVis": 1,
+      "charge": 0.7128,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 54.176
+    },
+    {
+      "f": 1668,
+      "t": 69.4583,
+      "shot": "S13",
+      "act": "ACT IV",
+      "m": 1.074,
+      "elevDeg": 1.5035,
+      "discVis": 0.5084,
+      "charge": 0.7388,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 65.531
+    },
+    {
+      "f": 1824,
+      "t": 75.9583,
+      "shot": "S14",
+      "act": "ACT V",
+      "m": 0.649,
+      "elevDeg": 1.3973,
+      "discVis": 0.2595,
+      "charge": 1,
+      "whiteGoldBloom": 1,
+      "riaShadowLen": 70.516
+    },
+    {
+      "f": 1916,
+      "t": 79.7917,
+      "shot": "S15",
+      "act": "ACT V",
+      "m": 0.0035,
+      "elevDeg": 1.2359,
+      "discVis": 0.0001,
+      "charge": 1,
+      "whiteGoldBloom": 1,
+      "riaShadowLen": 79.728
+    },
+    {
+      "f": 2054,
+      "t": 85.5417,
+      "shot": "S16",
+      "act": "ACT V",
+      "m": -4.659,
+      "elevDeg": 0.0702,
+      "discVis": 0,
+      "charge": 0,
+      "whiteGoldBloom": 0,
+      "riaShadowLen": 246.368
+    }
+  ]
+}

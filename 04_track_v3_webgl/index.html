@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE LAST LIGHT // 마지막 볕 — V3 WebGL2 Procedural Graphic Cinema</title>
+  <link rel="icon" href="data:," />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "three/addons/": "/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #000000;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Bahnschrift", "Segoe UI", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    }
+    #outputCanvas {
+      width: 1920px;
+      height: 1080px;
+      max-width: 100vw;
+      max-height: 100vh;
+      object-fit: contain;
+      display: block;
+      background: #000000;
+    }
+    #interactiveUI {
+      position: fixed;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      background: rgba(12, 10, 18, 0.88);
+      border: 1px solid rgba(242, 179, 91, 0.45);
+      border-radius: 6px;
+      color: #ede3cf;
+      font-size: 12px;
+      z-index: 20;
+    }
+    #interactiveUI button {
+      background: #1f1a2c;
+      color: #f2b35b;
+      border: 1px solid rgba(242, 179, 91, 0.5);
+      border-radius: 4px;
+      padding: 3px 8px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 11px;
+    }
+    #interactiveUI input[type="range"] {
+      width: 260px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="outputCanvas" width="1920" height="1080"></canvas>
+  <div id="interactiveUI">
+    <button id="playBtn">Pause</button>
+    <input id="scrubber" type="range" min="1" max="2112" step="1" value="1" />
+    <span id="timeLabel">F0001 / 2112</span>
+    <button data-jump="100">S01</button>
+    <button data-jump="230">S02</button>
+    <button data-jump="450">S04</button>
+    <button data-jump="910">S07</button>
+    <button data-jump="1175">S09</button>
+    <button data-jump="1260">S10</button>
+    <button data-jump="1512">f1512</button>
+    <button data-jump="1668">S13</button>
+    <button data-jump="1817">f1817</button>
+    <button data-jump="1921">f1921</button>
+    <button data-jump="2050">S16</button>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

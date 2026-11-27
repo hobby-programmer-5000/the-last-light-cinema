@@ -1,0 +1,142 @@
+{
+  "title": "The Last Light (마지막 볕)",
+  "duration_s": 88.0,
+  "fps": 24,
+  "total_frames": 2112,
+  "frame_to_sec_formula": "(f - 1) / 24.0",
+  "audio_master_spec": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "target_lufs": -14.0,
+    "tolerance_lufs": 1.0,
+    "max_true_peak_dbtp": -2.0
+  },
+  "tempos": {
+    "lantern_breath_hz": 0.8,
+    "lantern_breath_bpm": 48.0,
+    "war_drums_bpm": 96.0,
+    "censer_pendulum_period_s": 3.475,
+    "ward_arc_half_period_s": 1.7375,
+    "west_wind_speed_m_s": 6.0
+  },
+  "music_cues": [
+    {
+      "id": "M1",
+      "shots": ["S01", "S02"],
+      "start_s": 0.0,
+      "end_s": 12.0,
+      "start_f": 1,
+      "end_f": 288,
+      "description": "Low string drone + clear glass harmonics (Sun tone). Violet drone joins at f40 ignition; opens with frame drum hit on f211 crane-up."
+    },
+    {
+      "id": "M2",
+      "shots": ["S03", "S04", "S05"],
+      "start_s": 12.0,
+      "end_s": 30.0,
+      "start_f": 289,
+      "end_f": 720,
+      "bpm": 96,
+      "description": "War drums at 96 BPM (= 2x flame breath), strings and percussion ONLY (NO brass). Two peaks: collision f529 (0:22.00) and cavalry flank f625 (0:26.00)."
+    },
+    {
+      "id": "M3",
+      "shots": ["S06", "S07", "S08"],
+      "start_s": 30.0,
+      "end_s": 44.0,
+      "start_f": 721,
+      "end_f": 1056,
+      "description": "Breathless string ostinato. Hard muffle/cutoff at smoke f751 (0:31.25), cold high glass shimmer at flare f781, wide deep bass pad on fortress reveal S08 (0:42.50)."
+    },
+    {
+      "id": "M4",
+      "shots": ["S09", "S10", "S11", "S12", "S13"],
+      "start_s": 44.0,
+      "end_s": 72.0,
+      "start_f": 1057,
+      "end_f": 1728,
+      "bpm": 48,
+      "description": "Near-total silence. 0.8 Hz Lantern Breath + slow rising tension string harmonic in S11. Seluan layered low-choir theme introduced at f1153. Total 0.5s silence before f1512 dry glass tick."
+    },
+    {
+      "id": "M5",
+      "shots": ["S14", "S15"],
+      "start_s": 72.0,
+      "end_s": 80.0,
+      "start_f": 1729,
+      "end_f": 1921,
+      "description": "Sun tone + choir crescendo across f1769-1817 charge, brightest crystalline bell chord at f1817 (1:15.67), surging climax on sun-step dash f1895-1919, HARD CUT TO TOTAL SILENCE at f1921 (1:20.00)."
+    },
+    {
+      "id": "M6",
+      "shots": ["S16"],
+      "start_s": 82.0,
+      "end_s": 88.0,
+      "start_f": 1969,
+      "end_f": 2112,
+      "description": "Cold twilight wind returns on fade-in; stone crack + rising golden tone tripling at f2041 sun boundary; dissonant flame thrash at f2065; final beat total silence f2101-2112."
+    }
+  ],
+  "flame_pulse_peaks_1idx": {
+    "S01": [19, 49, 79, 109, 139],
+    "S09": [1082, 1113, 1143, 1172],
+    "S10": [1221, 1250, 1280, 1311],
+    "S11": [1344, 1374, 1404, 1434, 1464, 1494],
+    "S12": [1524, 1554, 1584],
+    "S13": [1611, 1641, 1670, 1701],
+    "S14": [1754, 1785, 1815, 1844],
+    "S15": [1898]
+  },
+  "ward_arc_frames_1idx": {
+    "S10": [1223, 1265, 1306],
+    "S11": [1344, 1386, 1427, 1469],
+    "S12": [1553, 1594],
+    "S13": [1632, 1673, 1715],
+    "note": "Suppressed at f1511 (f1498-1516 off) so shadow contact at f1512 reads cleanly in silence."
+  },
+  "critical_sync_beats": [
+    {"frame": 40,   "time_s": 1.625,  "shot": "S01", "event": "Spire lantern ignites; deep distant glass boom + violet drone + downward rib glissando + salt-crow bursts"},
+    {"frame": 134,  "time_s": 5.542,  "shot": "S01", "event": "Western gate flame whoosh; 0.8 Hz breath begins"},
+    {"frame": 148,  "time_s": 6.125,  "shot": "S02", "event": "Ria draws Dawnedge (f148-168 crystal draw + air swing)"},
+    {"frame": 196,  "time_s": 8.125,  "shot": "S02", "event": "First gold spark at blade tip (charge 0.004); delicate glass ping"},
+    {"frame": 211,  "time_s": 8.750,  "shot": "S02", "event": "Crane-up begins; frame drum strike + shield bronze wave"},
+    {"frame": 409,  "time_s": 17.000, "shot": "S04", "event": "12 bronze dishes slew; grinding gear + searing converging sunbeam sweep (f409-489)"},
+    {"frame": 529,  "time_s": 22.000, "shot": "S05", "event": "Armies collide at center; stereo shockwave spreading outward"},
+    {"frame": 625,  "time_s": 26.000, "shot": "S05", "event": "Northern cavalry wedge strikes flank; hoof thunder peak"},
+    {"frame": 751,  "time_s": 31.250, "shot": "S06", "event": "Smoke pillar blocks sun; Sun tone cuts abruptly, audio muffles low-pass"},
+    {"frame": 778,  "time_s": 32.375, "shot": "S06", "event": "Ine looses flare arrow; f781 cold crystalline ping + high-pass white burst"},
+    {"frame": 875,  "time_s": 36.417, "shot": "S07", "event": "Golem G1 fist slams salt floor"},
+    {"frame": 896,  "time_s": 37.292, "shot": "S07", "event": "Gorvan reflects sunbeam into heart; 24 chain links ping incandescent every 0.1s"},
+    {"frame": 955,  "time_s": 39.750, "shot": "S07", "event": "Chains snap; 30 basalt boulders collapse"},
+    {"frame": 1069, "time_s": 44.500, "shot": "S09", "event": "Gate flame sucked inward (f1069-1093); reverse fire inhale"},
+    {"frame": 1153, "time_s": 48.000, "shot": "S09", "event": "Seluan condenses ground-up (f1153-1189); layered multi-voice low choir + slate scales"},
+    {"frame": 1512, "time_s": 62.958, "shot": "S11", "event": "SHADOW CONTACT: 0.5s dead silence -> single dry glass TICK"},
+    {"frame": 1544, "time_s": 64.292, "shot": "S12", "event": "Violet pulse hits Ria; sharp inhale + dry cloth hiss as cape flashes grey"},
+    {"frame": 1585, "time_s": 66.000, "shot": "S12", "event": "Halt wave freezes Faded (f1585) and Compact (f1597); battlefield roar cuts to dead silence"},
+    {"frame": 1729, "time_s": 72.000, "shot": "S14", "event": "Gorvan plants bronze tower shield into stone"},
+    {"frame": 1769, "time_s": 73.667, "shot": "S14", "event": "Lens focus climbs blade; 2.0s Sun tone + choir crescendo (charge 0.76 -> 1.00)"},
+    {"frame": 1817, "time_s": 75.667, "shot": "S14", "event": "PURE WHITE-GOLD BLOOM (#FFF3D6): brightest pure crystalline bell chord in film"},
+    {"frame": 1873, "time_s": 78.000, "shot": "S15", "event": "Ine looses chain-cutting arrow; f1895 chain snaps + Ria sun-step rapid footsteps"},
+    {"frame": 1915, "time_s": 79.750, "shot": "S15", "event": "Censer hits plaza; metal smash + glass ward shatter"},
+    {"frame": 1921, "time_s": 80.000, "shot": "S15", "event": "SUNSET CLASH (m=0): 1-frame colossal impact -> INSTANT TOTAL SILENCE (f1921-1926) + fading tinnitus"},
+    {"frame": 1993, "time_s": 83.000, "shot": "S16", "event": "Golden crack races up fortress (120 m/s); f2041 flares 3x past z=258m sunlit boundary; f2065 lantern thrashes; f2101-2112 silence"}
+  ],
+  "dialogue": [
+    {"frame": 196,  "time_s": 8.125,  "shot": "S02", "speaker": "Ria",    "ko": "마지막 볕이야. 전부 마셔.", "en": "Last light. Drink all of it.", "direction": "Whispered under hood toward the sun as first gold spark appears on tip"},
+    {"frame": 229,  "time_s": 9.500,  "shot": "S02", "speaker": "Gorvan", "ko": "방패, 들어라.", "en": "Shields. Up.", "direction": "Low, clipped inside box helm just before crane-up"},
+    {"frame": 751,  "time_s": 31.250, "shot": "S06", "speaker": "Siel",   "ko": "볕이 끊겼어.", "en": "The light's cut.", "direction": "Breathless while running as smoke swallows the sun"},
+    {"frame": 771,  "time_s": 32.083, "shot": "S06", "speaker": "Ine",    "ko": "눈 감아요!", "en": "Eyes shut!", "direction": "Quick warning while drawing flare arrow"},
+    {"frame": 891,  "time_s": 37.083, "shot": "S07", "speaker": "Gorvan", "ko": "심장… 보인다.", "en": "The heart… I see it.", "direction": "Gritted teeth tilting tower shield"},
+    {"frame": 997,  "time_s": 41.500, "shot": "S08", "speaker": "Ria",    "ko": "다시 차오른다.", "en": "It's filling again.", "direction": "Almost to herself watching Dawnedge glow return"},
+    {"frame": 1194, "time_s": 49.708, "shot": "S09", "speaker": "Seluan", "ko": "…빛을 가져왔구나.", "en": "…You brought me light.", "direction": "Slow layered chorus of absorbed voices (deep solemn male + staggered young female whisper)"},
+    {"frame": 1405, "time_s": 58.500, "shot": "S11", "speaker": "Gorvan", "ko": "움직이지 마.", "en": "Don't move.", "direction": "Kneeling behind shield, quieter than breath"},
+    {"frame": 1460, "time_s": 60.792, "shot": "S11", "speaker": "Siel",   "ko": "한 뼘.", "en": "One hand's breadth.", "direction": "Barely audible while raising ring lens"},
+    {"frame": 1544, "time_s": 64.292, "shot": "S12", "speaker": "Ria",    "ko": "(들숨)", "en": "(a sharp breath)", "direction": "Sharp gasp as violet pulse hits and red half-cape flashes grey"},
+    {"frame": 1556, "time_s": 64.792, "shot": "S12", "speaker": "Seluan", "ko": "닿았다. 이제 그 색도 내 것이다.", "en": "It touched. Now its colour is mine.", "direction": "Very slow layered chorus as right hand rises"},
+    {"frame": 1669, "time_s": 69.500, "shot": "S13", "speaker": "Ria",    "ko": "반 남았어. 충분해.", "en": "Half a sun. It's enough.", "direction": "Steady, unwavering, watching the half-sunk sun"},
+    {"frame": 1731, "time_s": 72.083, "shot": "S14", "speaker": "Gorvan", "ko": "받아!", "en": "Take it!", "direction": "Driving tower shield into hexagonal stone"},
+    {"frame": 1770, "time_s": 73.708, "shot": "S14", "speaker": "Siel",   "ko": "칼끝에 맞춘다.", "en": "Onto the tip.", "direction": "Focused, steering lens beam onto Dawnedge"},
+    {"frame": 1861, "time_s": 77.500, "shot": "S14", "speaker": "Ria",    "ko": "이네.", "en": "Ine.", "direction": "Single-word signal"},
+    {"frame": 1895, "time_s": 78.917, "shot": "S15", "speaker": "Ria",    "ko": "하—", "en": "Ha—", "direction": "Short forceful exhale launching sun-step dash"}
+  ]
+}

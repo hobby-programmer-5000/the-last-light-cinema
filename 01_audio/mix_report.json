@@ -1,0 +1,174 @@
+{
+  "metrics": {
+    "wav": {
+      "path": "01_audio\\the_last_light_master_audio.wav",
+      "duration_s": 88.0,
+      "lufs": -14.8,
+      "lra": 9.3,
+      "true_peak_dbtp": -2.5
+    },
+    "m4a": {
+      "path": "01_audio\\the_last_light_master_audio.m4a",
+      "duration_s": 88.0,
+      "lufs": -14.8,
+      "lra": 9.3,
+      "true_peak_dbtp": -2.3
+    }
+  },
+  "dialogue_placed": [
+    {
+      "id": "f0196_ria",
+      "frame": 196,
+      "character": "ria",
+      "start_s": 8.125,
+      "dry_dur_s": 1.619
+    },
+    {
+      "id": "f0229_gorvan",
+      "frame": 229,
+      "character": "gorvan",
+      "start_s": 9.5,
+      "dry_dur_s": 1.117
+    },
+    {
+      "id": "f0751_siel",
+      "frame": 751,
+      "character": "siel",
+      "start_s": 31.25,
+      "dry_dur_s": 1.039
+    },
+    {
+      "id": "f0771_ine",
+      "frame": 771,
+      "character": "ine",
+      "start_s": 32.083,
+      "dry_dur_s": 0.697
+    },
+    {
+      "id": "f0891_gorvan",
+      "frame": 891,
+      "character": "gorvan",
+      "start_s": 37.083,
+      "dry_dur_s": 3.064
+    },
+    {
+      "id": "f0997_ria",
+      "frame": 997,
+      "character": "ria",
+      "start_s": 41.5,
+      "dry_dur_s": 1.042
+    },
+    {
+      "id": "f1194_seluan_male",
+      "frame": 1194,
+      "character": "seluan_male",
+      "start_s": 49.708,
+      "dry_dur_s": 3.076
+    },
+    {
+      "id": "f1194_seluan_woman",
+      "frame": 1194,
+      "character": "seluan_woman",
+      "start_s": 50.008,
+      "dry_dur_s": 3.036
+    },
+    {
+      "id": "f1194_seluan_whisper",
+      "frame": 1194,
+      "character": "seluan_whisper",
+      "start_s": 50.268,
+      "dry_dur_s": 3.068
+    },
+    {
+      "id": "f1405_gorvan",
+      "frame": 1405,
+      "character": "gorvan",
+      "start_s": 58.5,
+      "dry_dur_s": 0.787
+    },
+    {
+      "id": "f1460_siel",
+      "frame": 1460,
+      "character": "siel",
+      "start_s": 60.792,
+      "dry_dur_s": 0.677
+    },
+    {
+      "id": "f1544_ria_gasp",
+      "frame": 1544,
+      "character": "ria",
+      "start_s": 64.292,
+      "dry_dur_s": 0.192
+    },
+    {
+      "id": "f1556_seluan_male",
+      "frame": 1556,
+      "character": "seluan_male",
+      "start_s": 64.792,
+      "dry_dur_s": 3.703
+    },
+    {
+      "id": "f1556_seluan_woman",
+      "frame": 1556,
+      "character": "seluan_woman",
+      "start_s": 65.072,
+      "dry_dur_s": 3.705
+    },
+    {
+      "id": "f1556_seluan_whisper",
+      "frame": 1556,
+      "character": "seluan_whisper",
+      "start_s": 65.312,
+      "dry_dur_s": 3.706
+    },
+    {
+      "id": "f1669_ria",
+      "frame": 1669,
+      "character": "ria",
+      "start_s": 69.5,
+      "dry_dur_s": 2.177
+    },
+    {
+      "id": "f1731_gorvan",
+      "frame": 1731,
+      "character": "gorvan",
+      "start_s": 72.083,
+      "dry_dur_s": 0.472
+    },
+    {
+      "id": "f1770_siel",
+      "frame": 1770,
+      "character": "siel",
+      "start_s": 73.708,
+      "dry_dur_s": 1.742
+    },
+    {
+      "id": "f1861_ria",
+      "frame": 1861,
+      "character": "ria",
+      "start_s": 77.5,
+      "dry_dur_s": 0.372
+    },
+    {
+      "id": "f1895_ria_grunt",
+      "frame": 1895,
+      "character": "ria",
+      "start_s": 78.917,
+      "dry_dur_s": 0.127
+    }
+  ],
+  "silence_windows_verified": {
+    "pre_f1512_silence": [
+      62.4583,
+      62.9583
+    ],
+    "f1921_impact_and_void": [
+      80.0,
+      82.0
+    ],
+    "final_beat_silence": [
+      87.5,
+      88.0
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "S08",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 4,
+  "target_frames": 96,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChdZUmtKYTlLeE9kUEIxZThQdWVLTDBBaxIXWVJrSmE5S3hPZFBCMWU4UHVlS0wwQWs",
+  "gen_elapsed_s": 90.54,
+  "total_elapsed_s": 107.02,
+  "usage": {
+    "initial_input_tokens": 24609,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 23168
+      },
+      {
+        "modality": "text",
+        "tokens": 341
+      },
+      {
+        "modality": "image",
+        "tokens": 1100
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 34752
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 24609,
+    "total_output_tokens": 34752,
+    "total_thought_tokens": 1242,
+    "total_tokens": 60603,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain. Use the uploaded reference image strictly for dark basalt 24-rib onion fortress masonry and salt-plain dusk textures only\u2014never copy the reference image's camera framing, character count, or subject size. Upgrade this 18mm tracking shot and upward crane reveal into real 65mm live-action footage: keep ONLY the exact four walking hooded/helmed figures from the input video (strictly 4 figures total, ONLY ONE circular glass ring lens\u2014NEVER add a fifth figure or second ring lens!). Upgrade drifting brown smoke, scattered dark basalt golem rubble, pale hexagonal-paved plaza, warm golden sunset returning on the sword (partial gold only, never white-gold), and the colossal 440m 24-rib onion basalt fortress with interior needle towers and hexagonal top lantern cage. No gothic spires, no burning eye, no dark bar ghosts. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 4.032,
+    "size_bytes": 6742889,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 96
+  }
+}

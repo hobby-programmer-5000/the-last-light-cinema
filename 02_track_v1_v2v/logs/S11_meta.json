@@ -1,0 +1,49 @@
+{
+  "id": "S11",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 8,
+  "target_frames": 192,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChdNQkVKYTlYY0haQ1l2cjBQeTlUbG9BcxIXTUJFSmE5WGNIWkNZdnIwUHk5VGxvQXM",
+  "gen_elapsed_s": 111.13,
+  "total_elapsed_s": 432.97,
+  "usage": {
+    "initial_input_tokens": 48879,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 46336
+      },
+      {
+        "modality": "text",
+        "tokens": 343
+      },
+      {
+        "modality": "image",
+        "tokens": 2200
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 69504
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 48879,
+    "total_output_tokens": 69504,
+    "total_thought_tokens": 860,
+    "total_tokens": 119243,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain. Use the first reference image strictly for slate-scale bell cloak, six iron collar ribs, hexagonal violet flame-cage head, and twisted staff textures, and the second reference image strictly for dark basalt 24-rib onion fortress masonry and salt-plain dusk textures only\u2014never copy any reference image's framing, character count, or subject size. Upgrade this completely locked high side-angle standoff into real 65mm live-action footage: the four tiny heroes on the far LEFT, colossal 7.2m bell-cloaked giant Seluan with hexagonal violet flame-cage head on the far RIGHT, horizontal warm golden sunlight band across the weathered hexagonal plaza with four razor-black shadow fingers slowly creeping right. Preserve the utter stillness, subtle synchronized violet flame breathing, intermittent violet arc ward flicker, slow rising ring lens, and the EXACT final-frame shadow-tip contact with the cloak hem. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 8.0427,
+    "size_bytes": 5444977,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 192
+  }
+}

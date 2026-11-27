@@ -1,0 +1,156 @@
+[
+  {
+    "shot": "S02",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S02_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S02_strip.png",
+    "interaction_id": "v1_ChdVZ3dKYS1yWks1TzAycm9QakkyaWdRZxIXVWd3SmEtclpLNU8wMnJvUGpJMmlnUWc",
+    "duration_s": 6.037,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 99.2
+  },
+  {
+    "shot": "S01",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S01_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S01_strip.png",
+    "interaction_id": "v1_ChdZdzRKYV83Q0Q2em0ycm9QMzd5a2dROBIXWXc0SmFfN0NENnptMnJvUDM3eWtnUTg",
+    "duration_s": 6.037,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 62.9
+  },
+  {
+    "shot": "S03",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S03_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S03_strip.png",
+    "interaction_id": "v1_ChdjUTRKYTdTdkNmUzMycm9QanZQYmtBRRIXY1E0SmE3U3ZDZlMzMnJvUGp2UGJrQUU",
+    "duration_s": 4.032,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 78.3
+  },
+  {
+    "shot": "S04",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S04_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S04_strip.png",
+    "interaction_id": "v1_ChdYZzRKYTczWUplZTAwLWtQd3JHdmdBbxIXWGc0SmE3M1lKZWUwMC1rUHdyR3ZnQW8",
+    "duration_s": 5.035,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 57.2
+  },
+  {
+    "shot": "S05",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S05_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S05_strip.png",
+    "interaction_id": "v1_ChdiQTRKYTU3MEZOV04xZThQNXAyWTRRbxIXYkE0SmE1NzBGTldOMWU4UDVwMlk0UW8",
+    "duration_s": 9.024,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 77.1
+  },
+  {
+    "shot": "S06",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S06_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S06_strip.png",
+    "interaction_id": "v1_ChZ1QTRKYTl5Z0hmNmswLWtQbHJ6cldREhZ1QTRKYTl5Z0hmNmswLWtQbHJ6cldR",
+    "duration_s": 5.035,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 67.2
+  },
+  {
+    "shot": "S07",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S07_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S07_strip.png",
+    "interaction_id": "v1_Chd3ZzRKYTRhSkQ3YnYycm9Qb3NMUW1BRRIXd2c0SmE0YUpEN2J2MnJvUG9zTFFtQUU",
+    "duration_s": 5.035,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 70.3
+  },
+  {
+    "shot": "S09",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S09_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S09_strip.png",
+    "interaction_id": "v1_ChcwZzRKYTdfOEo2dTkxZThQN3JESTRBURIXMGc0SmE3XzhKNnU5MWU4UDdyREk0QVE",
+    "duration_s": 6.037,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 68.0
+  },
+  {
+    "shot": "S12",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S12_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S12_strip.png",
+    "interaction_id": "v1_ChZEQkVKYTQ3N01wVGI5dE1QdnQtUVlREhZEQkVKYTQ3N01wVGI5dE1QdnQtUVlR",
+    "duration_s": 4.032,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 77.2
+  },
+  {
+    "shot": "S13",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S13_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S13_strip.png",
+    "interaction_id": "v1_ChdfUkFKYTd2MkZZclo5dE1Qb2RySm1RWRIXX1JBSmE3djJGWXJaOXRNUG9kckptUVk",
+    "duration_s": 5.035,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 58.4
+  },
+  {
+    "shot": "S14",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S14_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S14_strip.png",
+    "interaction_id": "v1_ChdVUkVKYTZtckFybS12cjBQdUp5UmdRYxIXVVJFSmE2bXJBcm0tdnIwUHVKeVJnUWM",
+    "duration_s": 6.037,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 61.9
+  },
+  {
+    "shot": "S15",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S15_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S15_strip.png",
+    "interaction_id": "v1_ChdXQkVKYS1xdkVjTDgxZThQbTc3RjZRZxIXV0JFSmEtcXZFY0w4MWU4UG03N0Y2UWc",
+    "duration_s": 4.032,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 58.2
+  },
+  {
+    "shot": "S16",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S16_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S16_strip.png",
+    "interaction_id": "v1_ChdvUkVKYTY3dURzUDExZThQbjV2UWtBcxIXb1JFSmE2N3VEc1AxMWU4UG41dlFrQXM",
+    "duration_s": 6.037,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 65.8
+  },
+  {
+    "shot": "S06",
+    "status": "SUCCESS",
+    "output": "03_track_v2_i2v\\clips_raw\\S06_raw.mp4",
+    "strip": "03_track_v2_i2v\\strips\\S06_strip.png",
+    "interaction_id": "v1_ChcwVDRKYThfaE5jeXgycm9QaHF1V3dRbxIXMFQ0SmE4X2hOY3l4MnJvUGhxdVd3UW8",
+    "duration_s": 5.035,
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "elapsed_s": 68.2
+  }
+]

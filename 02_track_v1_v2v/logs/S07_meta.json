@@ -1,0 +1,49 @@
+{
+  "id": "S07",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 5,
+  "target_frames": 120,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChdCZzhKYTl1bEg1aXcycm9QeV9yLW9BNBIXQmc4SmE5dWxINWl3MnJvUHlfci1vQTQ",
+  "gen_elapsed_s": 103.39,
+  "total_elapsed_s": 121.9,
+  "usage": {
+    "initial_input_tokens": 32608,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 28960
+      },
+      {
+        "modality": "text",
+        "tokens": 348
+      },
+      {
+        "modality": "image",
+        "tokens": 3300
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 43440
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 32608,
+    "total_output_tokens": 43440,
+    "total_thought_tokens": 1056,
+    "total_tokens": 77104,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain. Use the first reference image strictly for angular dark basalt golem boulders, glowing violet chain heart, and charcoal violet-cracked horde textures, the second reference image strictly for weathered linen, worn wool cloaks, cream/gold plate, hammered bronze shield, and glass lens textures, and the third reference image strictly for dark basalt 24-rib onion fortress masonry and salt-plain dusk textures only\u2014never copy any reference image's framing, character count, or subject size. Upgrade this low ground-level clash into real 65mm live-action footage: the colossal 18m angular basalt-boulder golem with violet chain heart slamming its fist and rearing up, the lower-right shield bearer reflecting a dazzling golden sunbeam across frame into its chained heart, links superheating white-hot and snapping as heavy basalt boulders burst outward, with the colossal ribbed basalt fortress behind during the exact whip tilt-up. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 5.0347,
+    "size_bytes": 5794199,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 120
+  }
+}

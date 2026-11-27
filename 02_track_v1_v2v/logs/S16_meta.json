@@ -1,0 +1,49 @@
+{
+  "id": "S16",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 6,
+  "target_frames": 144,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChdkajRKYTZHaE5wNncycm9QeTdMN3NBWRIXZGo0SmE2R2hOcDZ3MnJvUHk3TDdzQVk",
+  "gen_elapsed_s": 79.63,
+  "total_elapsed_s": 83.33,
+  "usage": {
+    "initial_input_tokens": 36320,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1100
+      },
+      {
+        "modality": "text",
+        "tokens": 468
+      },
+      {
+        "modality": "video",
+        "tokens": 34752
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 52128
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 36320,
+    "total_output_tokens": 52128,
+    "total_thought_tokens": 818,
+    "total_tokens": 89266,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain. Use the uploaded reference image strictly for dark basalt 24-rib onion fortress masonry and salt-plain dusk textures only\u2014never copy the reference image's camera framing, character count, or subject size. Quiet, solemn, restrained 80mm telephoto post-sunset twilight shot (4.6 minutes after sunset) fading up smoothly from black onto the completely intact 440m 24-rib dark basalt onion fortress standing over the darkened salt plain with two vast silent frozen armies and the straight black scorched corridor facing the threshold. Strictly preserve the sharp horizontal sunlight cutoff at z=258m from the input video: the lower two-thirds of the basalt fortress sit in deep cold indigo dusk shadow, while ONLY the uppermost curving stone ribs catch pale last golden sunlight. A narrow, crisp luminous golden light crack races cleanly upward along the stone from the dark western gate, flares three times brighter strictly as a thin radiant golden line as it crosses into the pale-gold sunlit upper band, and reaches the hexagonal lantern cage at the summit. CRITICAL: ONLY the violet flame contained inside the small hexagonal summit lantern cage flickers and thrashes erratically\u2014STRICTLY NO explosion, NO fireball, NO mushroom plume, NO smoke cloud, NO erupting debris, NO collapsing stone! The fortress remains utterly intact, quiet, and ambiguous as the image fades cleanly to #000000 black at the end before revealing whether the flame goes out. No burning eye, no gothic spires. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 6.0373,
+    "size_bytes": 3251100,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 144
+  }
+}

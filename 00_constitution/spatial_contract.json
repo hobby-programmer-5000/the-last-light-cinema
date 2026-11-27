@@ -1,0 +1,308 @@
+{
+  "project": "The Last Light (마지막 볕)",
+  "source_bible": "00_constitution/source_prompt_pack.md",
+  "video_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "total_frames": 2112,
+    "duration_s": 88.0,
+    "aspect_ratio": "2.39:1",
+    "active_crop_rect": {
+      "x": 0,
+      "y": 138,
+      "width": 1920,
+      "height": 804,
+      "y_end_exclusive": 942,
+      "top_matte_px": 138,
+      "bottom_matte_px": 138,
+      "matte_hex": "#000000",
+      "verified_from_opus_draft": "Row-mean profile across S01_mid jumps from 0.82 at y=137 to 152.95 at y=138, and drops from 142.41 at y=941 to 1.89 at y=942 (H.264 4:2:0 compression rings slightly 2-4px into matte; all remaster tracks MUST overlay pure #000000 bars at y<138 and y>=942)."
+    }
+  },
+  "coordinate_system": {
+    "handedness": "right_handed",
+    "up_axis": "+Z",
+    "unit_meters": 1.0,
+    "east_axis": "+X (toward Velkra Lanternhold)",
+    "west_axis": "-X (toward setting equinox sun)",
+    "south_axis": "-Y (default side-shot camera position)",
+    "west_wind_vector_m_s": [6.0, 0.0, 0.0],
+    "screen_direction_lock": {
+      "sun_direction": "west (-X, behind heroes or screen-left in side views)",
+      "shadow_direction": "east (+X, lengthening toward fortress / screen-right)",
+      "wind_lean_direction": "east (+X: banners, capes, smoke, dust)",
+      "side_shots_blocking": "heroes on screen-left, Demon King Seluan and fortress on screen-right"
+    }
+  },
+  "world_clock_formulas": {
+    "frame_to_sec": "(f - 1) / 24.0",
+    "m_definition": "minutes remaining until upper limb of sun vanishes behind western ridge (m=24 at ignition S01, m=0 at local 18:06 sunset f1921)",
+    "solar_altitude_deg": "e(m) = 1.235 + 0.25 * m",
+    "sun_disc_radius_deg": 0.265,
+    "western_ridge_elevation_deg": 1.5,
+    "shadow_length_m": "height_m / tan(radians(e(m)))",
+    "solar_kelvin": "K(m) = 2100.0 + 54.17 * m",
+    "sunglass_amplification": 15.0,
+    "dawnedge_charge_integral": "0.04 * integral(v(m) dm) excluding smoke-occluded window m in [9.2, 10.98]",
+    "lantern_breath_hz": 0.8,
+    "lantern_breath_period_s": 1.25,
+    "gate_flame_calibrated_power_mw": 12.5,
+    "sun_vs_gate_equal_illuminance_m": 2.6,
+    "contact_event": {
+      "frame_1idx": 1512,
+      "time_s": 62.9583,
+      "m": 2.3574,
+      "solar_altitude_deg": 1.8244,
+      "formula": "atan(1.72 / 54.0) = 1.8244 deg",
+      "ria_head_height_m": 1.72,
+      "seluan_cloak_front_x_m": 54.0
+    },
+    "violet_pulse_speed_m_s": 40.0,
+    "violet_pulse_hit_ria_frame": 1544,
+    "grey_drain_width_m": 1.2,
+    "grey_drain_speed_m_s": 0.38,
+    "grey_drain_reaches_ria_origin_x": 0.29,
+    "grey_drain_reaches_ria_frame": 1921,
+    "halt_wave_speed_m_s": 200.0,
+    "halt_wave_time_to_clash_line_s": 2.01,
+    "censer_pendulum_length_m": 3.0,
+    "censer_pendulum_period_s": 3.475,
+    "ward_arc_radius_m": 6.0,
+    "ward_arc_duration_s": 0.3,
+    "sun_step_dash_speed_m_s": 50.0,
+    "sun_step_footprint_spacing_m": 2.5,
+    "sun_step_afterimages": 3,
+    "s16_crack_speed_m_s": 120.0,
+    "s16_sun_shadow_boundary_z_m": 258.0,
+    "pure_white_gold_first_frame_1idx": 1817,
+    "pure_white_gold_hex": "#FFF3D6"
+  },
+  "landmarks": {
+    "grauven_saltmarch": {
+      "x_range": [-4000, 1700],
+      "y_range": [-2500, 2500],
+      "max_relief_m": 1.0,
+      "surface": "pale cracked salt crust, polygonal tiles, ancient channels, scattered stones"
+    },
+    "western_ridge": {
+      "x": -12900,
+      "crest_z_m": 338,
+      "elevation_deg": 1.5,
+      "silhouette_hex": "#2A2630"
+    },
+    "southspur_plateau": {
+      "center": [-147, -300, 30],
+      "footprint_m": [80, 50],
+      "cliff_angle_deg": [75, 85],
+      "south_ramp_width_m": 8,
+      "mirror_dishes": {
+        "rows": 2,
+        "cols": 6,
+        "count": 12,
+        "diameter_m": 10.0,
+        "center_z_m": 35.5,
+        "facets_per_dish": 96,
+        "material": "polished bronze facets, verdigris rim, hexagonal turntable"
+      }
+    },
+    "sunward_compact_front": {"x": -1030, "y": 0, "total_soldiers": 7200, "crew_and_bearers": 112},
+    "clash_line": {"center": [-347, 0, 0]},
+    "scorched_corridor": {"x_range": [-347, -7], "y_range": [-12, 12], "width_m": 24.0, "created_shot": "S04"},
+    "threshold_plaza": {
+      "center": [65, 0, 0],
+      "radius_m": 70.0,
+      "shape": "semicircle open west",
+      "paver_hex": "#B9B2A6",
+      "paver_size_m": 1.2,
+      "seam_glow_hex": "#8A5CFF"
+    },
+    "chasm_ring": {"fortress_center": [395, 0], "radius_range_m": [260, 330], "floor_z_m": -180},
+    "bridge": {"x_range": [65, 135], "width_m": 18.0, "parapet_h_m": 1.2, "spans": 1},
+    "velkra_lanternhold": {
+      "center": [395, 0, 0],
+      "max_height_m": 440.0,
+      "drum": {"radius_m": 180.0, "height_m": 70.0, "batter_deg": 8.0, "window_slits": 772, "slit_size_m": [0.6, 2.0]},
+      "buttresses": {"count": 24, "angle_formula_deg": "7.5 + 15 * i"},
+      "onion_ribs": {
+        "count": 24,
+        "base_r_m": 186.0,
+        "base_z_m": 70.0,
+        "top_r_m": 24.0,
+        "top_z_m": 350.0,
+        "section_base_m": [14, 10],
+        "section_top_m": [5, 4],
+        "voussoir_interval_m": 7.0,
+        "inner_violet_seam_speed_m_s": 98.0
+      },
+      "bronze_ring_bands_z_m": [150, 240, 310],
+      "faded_sentries_on_rings": 60,
+      "needle_towers": {"count": 7, "height_range_m": [120, 260]},
+      "spire_octagonal_z_m": [350, 380],
+      "lantern_cage_hexagonal_z_m": [380, 420],
+      "lantern_needle_tip_z_m": 440.0,
+      "western_gate": {"pos": [215, 0, 20], "height_m": 40.0, "width_m": 24.0, "shape": "hexagonal arch, doorless"},
+      "hanging_chains": {"count": 24, "z_range_m": [100, 300], "link_m": 1.2}
+    }
+  },
+  "characters": {
+    "face_concealment_rule": "ZERO visible faces or exposed hair in any shot; camera never closer than 4.0m to any face.",
+    "ria_tann": {
+      "height_m": 1.72,
+      "palette": {
+        "cream_armor": "#EDE3CF",
+        "gold_trim": "#C9A24A",
+        "leather": "#4A3528",
+        "red_half_cape": "#A3322A"
+      },
+      "key_features": ["deep cowl hood", "asymmetric enlarged left pauldron", "1.1m crimson left-shoulder half-cape", "cream waist surcoat", "back scabbard"],
+      "weapon_dawnedge": {
+        "total_length_m": 1.3,
+        "blade_length_m": 1.0,
+        "empty_hex": "#8D8F94",
+        "charging_hex_ramp": ["#8D8F94", "#F2B35B", "#FFD27A"],
+        "full_white_gold_hex": "#FFF3D6",
+        "white_gold_unlock_frame": 1817,
+        "monotonic_charge_curve": [
+          {"shot": "S02", "frame": 145, "charge": 0.0},
+          {"shot": "S02", "frame": 236, "charge": 0.004},
+          {"shot": "S06", "frame": 751, "charge": 0.44, "note": "stalled while smoke occludes sun"},
+          {"shot": "S08", "frame": 1008, "charge": 0.57},
+          {"shot": "S11", "frame": 1416, "charge": 0.71},
+          {"shot": "S13", "frame": 1668, "charge": 0.76},
+          {"shot": "S14", "frame": 1817, "charge": 1.00, "note": "first pure white-gold bloom #FFF3D6"}
+        ]
+      }
+    },
+    "gorvan": {
+      "height_m": 1.98,
+      "palette": {
+        "teal_gambeson": "#1F5C5A",
+        "bronze_armor": "#8C6A3A"
+      },
+      "key_features": ["broadest square silhouette", "square box-style full helm with horizontal eye slit", "convex bronze mirror tower shield 2.1x1.1m with hexagonal rim and verdigris patina"]
+    },
+    "siel": {
+      "height_m": 1.85,
+      "palette": {
+        "saffron_robe": "#D99A2B",
+        "veil": "#E9D7B0",
+        "brass": "#B08D57"
+      },
+      "key_features": ["tall slender neutral silhouette", "vertically pleated saffron robe", "high collar and opaque pale veil", "2.6m staff with thin 2.2m diameter circular glass ring lens (focal length 1.3m)"]
+    },
+    "ine": {
+      "height_m": 1.62,
+      "palette": {
+        "moss_cloak": "#3E5634",
+        "leather": "#5C4632",
+        "flare_white": "#F4F1FF"
+      },
+      "key_features": ["smallest silhouette", "fitted moss hood", "1.5m recurve bow", "mirror-shard flare arrows (4-point cold white star burst)"]
+    },
+    "demon_king_seluan": {
+      "height_m": 7.2,
+      "scale_vs_human": 4.0,
+      "froude_speed_factor": 0.5,
+      "proportions_m": {
+        "legs": 3.2,
+        "torso": 2.0,
+        "neck_and_head": 1.4,
+        "neck_gap": 0.4,
+        "arms": 3.4,
+        "arm_reach_rule": "hands end at mid-thigh (NEVER knee-length)",
+        "fingers": 0.6
+      },
+      "collar_cage": {"ribs": 6, "outward_flare_deg": [30, 40], "width_m": 4.6, "height_m": 1.8},
+      "head_cage": {"shape": "hexagonal iron cage", "height_m": 1.4, "width_m": 1.0, "flame_hex": "#9B6BFF", "core_hex": "#E6D6FF"},
+      "bell_cloak": {
+        "shoulder_width_m": 4.0,
+        "hem_width_m": 9.0,
+        "length_m": 14.0,
+        "trailing_behind_m": 6.8,
+        "front_split": true,
+        "slate_scale_count": 3200,
+        "scale_hex": "#2C2A33",
+        "scale_edge_hex": "#7A4BD1",
+        "scale_ripple_speed_m_s": 2.0
+      },
+      "staff_and_censer": {
+        "staff_length_m": 9.0,
+        "censer_chain_m": 3.0,
+        "pendulum_period_s": 3.475,
+        "ward_arc_radius_m": 6.0
+      }
+    },
+    "cairn_golem": {
+      "count": 5,
+      "height_m": 18.0,
+      "boulder_count": 30,
+      "chain_links": 24,
+      "motion_slowdown_factor": 3.16,
+      "material": "angular dark volcanic basalt boulders with white salt crust on upper faces, bound around glowing violet chain heart"
+    },
+    "faded_soldier": {
+      "count": 6400,
+      "height_m": 2.1,
+      "skin_hex": "#1E1C22",
+      "crack_hex": "#7A4BD1",
+      "posture": "stooped charcoal-skinned humanoids, mid-thigh arms"
+    },
+    "salt_crow": {
+      "count": 1500,
+      "wingspan_m": 3.0,
+      "color_hex": "#2A2630"
+    }
+  },
+  "color_script_by_act": {
+    "Act I": {
+      "name": "Scale",
+      "shots": ["S01", "S02"],
+      "sun_kelvin_range": [3400, 3290],
+      "haze_hex": "#C9A27E",
+      "accents": {"fortress_seam": "#7A4BD1", "west_horizon": "#E8A15A"}
+    },
+    "Act II": {
+      "name": "Clash",
+      "shots": ["S03", "S04", "S05"],
+      "sun_kelvin_range": [3075, 2905],
+      "haze_hex": "#A88B6E",
+      "accents": {"beam_core": "#FFE2A8", "faded_cracks": "#7A4BD1"}
+    },
+    "Act III": {
+      "name": "Breakthrough",
+      "shots": ["S06", "S07", "S08"],
+      "sun_kelvin_range": [2700, 2420],
+      "haze_hex": "#5A4A40",
+      "accents": {"gold_rim": "#F2B35B", "flare_arrow": "#F4F1FF"}
+    },
+    "Act IV": {
+      "name": "Standoff",
+      "shots": ["S09", "S10", "S11", "S12", "S13"],
+      "sun_kelvin_range": [2330, 2155],
+      "haze_hex": "#9A8290",
+      "accents": {"gold_band": "#F2B35B", "violet_fire": "#8A5CFF", "grey_drain": "#8C8C8C"}
+    },
+    "Act V": {
+      "name": "Decision",
+      "shots": ["S14", "S15", "S16"],
+      "sun_kelvin_range": [2140, 2100],
+      "haze_hex": "#14121F",
+      "accents": {
+        "pure_white_gold_from_f1817": "#FFF3D6",
+        "clash_gold": "#FFD27A",
+        "clash_violet": "#9B6BFF"
+      }
+    }
+  },
+  "global_style_and_negatives": {
+    "live_action_style_prefix": "Live-action 65mm anamorphic theatrical cinema cinematography (Denis Villeneuve Dune / Roger Deakins dusk naturalism), practical weathered bronze, hammered plate armor, heavy woven wool and linen, fractured volcanic basalt, real volumetric desert dust and smoke, authentic optical light physics, 2.39:1 cinemascope framing, 24 fps, filmic AgX contrast, subtle 65mm film grain, soft natural optical halation with NO artificial lens-flare streaks. Equinox sunset due west (1-7 deg), long raking shadows east, steady 6 m/s west wind leaning capes/banners/smoke east. Two light sources: warm golden sunlight (#F2B35B) vs colour-eating violet fire (#8A5CFF). Zero visible human faces or hair (hidden by hoods, box-helm, veil, or silhouette). Pure white-gold (#FFF3D6) appears NOWHERE until Dawnedge reaches 100% charge at S14 f1817.",
+    "negative_prompt": "visible faces, exposed skin on face, eyes, hair, text, subtitles, logos, watermarks, UI borders, split screen panels, modern objects, guns, glass windows, eye-shaped towers, single black spike tower, burning eye on a tower, gothic cathedral, floating castle, crown spires, fairy-tale turrets, ray-burst sun emblems, Siren-Head creatures, knee-length arms on the giant, Souls-style spiky bosses, Sauron, Barad-dur, horizontal lens flare streaks, extra limbs, characters looking at the camera, daylight blue sky, rain, snow, cartoon cel-shading, plastic CG look."
+  },
+  "style_lock_references": {
+    "fortress": "00_constitution/refs/ref_velkra_lanternhold.png",
+    "heroes": "00_constitution/refs/ref_heroes_party.png",
+    "seluan": "00_constitution/refs/ref_demon_king_seluan.png",
+    "golem_faded": "00_constitution/refs/ref_golem_faded_army.png"
+  }
+}

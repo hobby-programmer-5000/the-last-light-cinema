@@ -1,0 +1,11 @@
+{
+  "name": "the-last-light-v3-webgl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Version 3: Code-Rendered 1-Pixel-Perfect Procedural Graphic Cinema + Solar World-Clock HUD for The Last Light (마지막 볕)",
+  "scripts": {
+    "preview": "node render_v3.mjs --preview",
+    "final": "node render_v3.mjs --final"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "S10",
+  "mode": "v2v",
+  "model": "gemini-omni-1.2-flash",
+  "target_duration_s": 5,
+  "target_frames": 120,
+  "resolution_req": "1080p",
+  "interaction_id": "v1_ChdIQkVKYThqT091S24wLWtQcU1tMGdBZxIXSEJFSmE4ak9PdUtuMC1rUHFNbTBnQWc",
+  "gen_elapsed_s": 102.13,
+  "total_elapsed_s": 413.71,
+  "usage": {
+    "initial_input_tokens": 30373,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1100
+      },
+      {
+        "modality": "text",
+        "tokens": 313
+      },
+      {
+        "modality": "video",
+        "tokens": 28960
+      }
+    ],
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 43440
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_input_tokens": 30373,
+    "total_output_tokens": 43440,
+    "total_thought_tokens": 772,
+    "total_tokens": 74585,
+    "total_tool_use_tokens": 0
+  },
+  "prompt": "Restyle the uploaded video into theatrical 65mm anamorphic live-action photorealism (Denis Villeneuve Dune and Roger Deakins dusk cinematography), turning the CG surfaces into tangible weathered basalt rock, hammered bronze, worn wool and linen, cracked salt flats, volumetric dust/smoke, and real firelight with subtle 65mm grain. Use the uploaded reference image strictly for slate-scale bell cloak, six iron collar ribs, hexagonal violet flame-cage head, and twisted staff textures only\u2014never copy the reference image's camera framing, character count, or subject size. Upgrade this strictly locked top-down aerial shot of the pale hexagonal-paved salt-stone plaza into real photographic 65mm footage: preserve the exact stark two-tone lighting\u2014horizontal warm golden sunlight band on the left with four razor-sharp pitch-black shadow fingers creeping rightward toward the dark bell-cloaked giant on the right (leaving a clear gap, NOT touching yet), and the violet firelit band running east across the stone bridge. Keep camera 100% locked top-down. Keep everything else the same: strictly preserve the exact figure count, positions, scale, distances, costumes, silhouettes, blocking, camera movement, lighting timing, shadow directions, and 2.39:1 widescreen framing from the input video\u2014never add, remove, or swap any figure. No visible faces, no hair, no subtitles, no text overlays, no artificial lens-flare streaks, single continuous shot with no extra scene cuts.",
+  "probe": {
+    "duration_s": 5.0347,
+    "size_bytes": 4976584,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 120
+  }
+}
