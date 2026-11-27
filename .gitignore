@@ -1,0 +1,60 @@
+# Dependencies & Python caches
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Large binary media (hosted on GitHub Release v1.0.0)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.aac
+*.blend
+*.blend1
+
+# Raw rendered frames, intermediate clips, stills, and contact sheets
+frames_final/
+stills_final/
+stills_preview/
+shots_raw/
+shots_conformed/
+clips_raw/
+clips_conformed/
+keyframes_live/
+keyframes_raw/
+source_overrides/
+contact_sheets/
+strips/
+
+# Per-stage generated artifacts & ephemeral upload caches
+00_constitution/refs/
+00_source_slices/clips/
+00_source_slices/frames/
+00_source_slices/frames_extra/
+00_source_slices/*.png
+01_audio/stems/
+01_audio/dialogue/
+01_audio/*.png
+02_track_v1_v2v/*.png
+02_track_v1_v2v/_concat_list.txt
+02_track_v1_v2v/upload_cache.json
+03_track_v2_i2v/concat_list.txt
+03_track_v2_i2v/upload_cache.json
+04_track_v3_webgl/*.png
+05_qa_master/*.png
+05_qa_master/audits/*.png
+05_qa_master/audits/**/*.png
